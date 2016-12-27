@@ -1,5 +1,3 @@
-## Getting started
-
 At the core of Ninjagoat there is the [ViewModel](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel). Every ViewModel in Ninjagoat has the responsibility of triggering a request to re-render the view it has been associated with whenever something changes. If you are used to wonderful systems that will automagically change your view whenever something changes with just the power of unicorns, [rainbows](https://www.youtube.com/watch?v=QH2-TGUlwu4) or convoluted digest loops then you might get disappointed. YOU are in charge of changing things, because YOU know best.
 
 ### Isn't this old school? Having to trigger a render every time?
